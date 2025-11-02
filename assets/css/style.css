@@ -1,0 +1,62 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  min-height: 100vh;
+}
+.sidebar .nav-link {
+  color: #ffffff;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 8px;
+}
+.sidebar .nav-link:hover {
+  background: #f0f2f5;
+  color: #0d6efd;
+}
+
+/* Quick Access Container */
+.quick-access {
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+/* Quick Access Card */
+.quick-card {
+  border-radius: 12px;
+  transition: all 0.2s ease-in-out;
+  cursor: pointer;
+  padding: 25px 15px;
+  margin: 0 10px; /* jarak antar card */
+  height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.quick-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+.quick-card i {
+  font-size: 32px;
+}
+.quick-card p {
+  margin: 10px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: #444;
+}
+
+
+/* Table */
+.table thead {
+  font-size: 14px;
+}
+.table tbody td {
+  font-size: 14px;
+}
+
+
